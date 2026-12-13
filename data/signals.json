@@ -1,6 +1,6 @@
 {
   "rulesVersion": "pathway-signals-v1",
-  "updatedAt": "2026-12-12T09:06:14.404Z",
+  "updatedAt": "2026-12-13T03:49:03.855Z",
   "push": {
     "channel": "ntfy",
     "connectedAt": "2026-11-13T01:09:31.487Z",
@@ -10,8 +10,8 @@
     "collateral-rank": {
       "state": "btc_leads",
       "since": "2026-10-06",
-      "value": 0.4845,
-      "valueAt": "2026-12-12T09:06:14.404Z",
+      "value": 0.4589,
+      "valueAt": "2026-12-13T03:49:03.855Z",
       "detail": {
         "line": 1
       },
@@ -21,15 +21,15 @@
     "collateral-share": {
       "state": "in_range",
       "since": "2026-11-11",
-      "value": 16.62,
-      "valueAt": "2026-12-12T09:06:14.404Z",
+      "value": 16.07,
+      "valueAt": "2026-12-13T03:49:03.855Z",
       "detail": {
-        "center": 14.17,
-        "scale": 0.8450820000000003,
-        "width": 2.5352460000000008,
-        "lower": 11.634754,
-        "upper": 16.705246000000002,
-        "observations": 67
+        "center": 14.24,
+        "scale": 0.9711030000000003,
+        "width": 2.913309000000001,
+        "lower": 11.326691,
+        "upper": 17.153309,
+        "observations": 68
       },
       "dataOk": true,
       "pending": null
@@ -37,24 +37,28 @@
     "lltv-privilege": {
       "state": "negative",
       "since": "2026-12-05",
-      "value": -0.508,
-      "valueAt": "2026-12-12T09:06:14.404Z",
+      "value": -0.038,
+      "valueAt": "2026-12-13T03:49:03.855Z",
       "detail": {
         "tolerance": 0.5
       },
       "dataOk": true,
-      "pending": null
+      "pending": {
+        "state": "parity",
+        "days": 1,
+        "needed": 3
+      }
     },
     "staking-flow": {
       "state": "falling",
       "since": "2026-12-10",
-      "value": 36.237,
-      "valueAt": "2026-12-12T09:06:14.404Z",
+      "value": 36.217,
+      "valueAt": "2026-12-13T03:49:03.855Z",
       "detail": {
-        "change": -0.0519999999999996,
+        "change": -0.07099999999999795,
         "windowDays": 30,
-        "reference": 36.289,
-        "referenceDay": "2026-11-12"
+        "reference": 36.288,
+        "referenceDay": "2026-11-13"
       },
       "dataOk": true,
       "pending": null
@@ -63,17 +67,17 @@
       "state": "accruing",
       "since": "2026-11-12",
       "value": 8067138,
-      "valueAt": "2026-12-12T09:06:14.404Z",
+      "valueAt": "2026-12-13T03:49:03.855Z",
       "detail": {
         "change": 0.0236819095504881,
         "windowDays": 30,
         "reference": 8065228,
-        "referenceDay": "2026-11-12"
+        "referenceDay": "2026-11-13"
       },
       "dataOk": true,
       "pending": {
         "state": "flat",
-        "days": 1,
+        "days": 2,
         "needed": 3
       }
     },
@@ -81,7 +85,7 @@
       "state": "minority",
       "since": "2026-11-06",
       "value": 49.8,
-      "valueAt": "2026-12-12T09:06:14.404Z",
+      "valueAt": "2026-12-13T03:49:03.855Z",
       "detail": {
         "line": 50
       },
@@ -91,8 +95,8 @@
     "burn-line": {
       "state": "below",
       "since": "2026-10-06",
-      "value": 6.623,
-      "valueAt": "2026-12-12T09:06:14.404Z",
+      "value": 6.583,
+      "valueAt": "2026-12-13T03:49:03.855Z",
       "detail": {
         "line": 10
       },
@@ -102,14 +106,14 @@
     "ethbtc-range": {
       "state": "in_range",
       "since": "2026-11-12",
-      "value": 0.030769,
-      "valueAt": "2026-12-12T09:06:14.404Z",
+      "value": 0.030662,
+      "valueAt": "2026-12-13T03:49:03.855Z",
       "detail": {
         "low": 0.025778,
         "high": 0.035151,
-        "positionPct": 53.3,
-        "daysSinceLow": 188.4,
-        "daysSinceHigh": 339.4
+        "positionPct": 52.1,
+        "daysSinceLow": 189.2,
+        "daysSinceHigh": 340.2
       },
       "dataOk": true,
       "pending": null
@@ -118,7 +122,7 @@
       "state": "Draft",
       "since": "2026-11-12",
       "value": "Draft",
-      "valueAt": "2026-12-12T09:06:14.404Z",
+      "valueAt": "2026-12-13T03:49:03.855Z",
       "detail": null,
       "dataOk": true,
       "pending": null
@@ -397,6 +401,10 @@
       {
         "d": "2026-12-12",
         "v": 0.4845
+      },
+      {
+        "d": "2026-12-13",
+        "v": 0.4589
       }
     ],
     "usdDebtEthSharePct": [
@@ -671,6 +679,10 @@
       {
         "d": "2026-12-12",
         "v": 16.62
+      },
+      {
+        "d": "2026-12-13",
+        "v": 16.07
       }
     ],
     "lltvGapPp": [
@@ -945,6 +957,10 @@
       {
         "d": "2026-12-12",
         "v": -0.508
+      },
+      {
+        "d": "2026-12-13",
+        "v": -0.038
       }
     ],
     "stakingRatioPct": [
@@ -1219,6 +1235,10 @@
       {
         "d": "2026-12-12",
         "v": 36.237
+      },
+      {
+        "d": "2026-12-13",
+        "v": 36.217
       }
     ],
     "burnOffsetPct": [
@@ -1493,6 +1513,10 @@
       {
         "d": "2026-12-12",
         "v": 6.623
+      },
+      {
+        "d": "2026-12-13",
+        "v": 6.583
       }
     ],
     "stableStrictSharePct": [
@@ -1767,6 +1791,10 @@
       {
         "d": "2026-12-12",
         "v": 49.8
+      },
+      {
+        "d": "2026-12-13",
+        "v": 49.8
       }
     ],
     "treasuryCohortEth": [
@@ -1892,6 +1920,10 @@
       },
       {
         "d": "2026-12-12",
+        "v": 8067138
+      },
+      {
+        "d": "2026-12-13",
         "v": 8067138
       }
     ],
@@ -2019,15 +2051,15 @@
       {
         "d": "2026-12-12",
         "v": 0.030769
+      },
+      {
+        "d": "2026-12-13",
+        "v": 0.030662
       }
     ]
   },
   "raw": {
     "collateral-rank": [
-      {
-        "d": "2026-10-13",
-        "s": "btc_leads"
-      },
       {
         "d": "2026-10-14",
         "s": "btc_leads"
@@ -2267,13 +2299,13 @@
       {
         "d": "2026-12-12",
         "s": "btc_leads"
+      },
+      {
+        "d": "2026-12-13",
+        "s": "btc_leads"
       }
     ],
     "collateral-share": [
-      {
-        "d": "2026-10-13",
-        "s": "accruing"
-      },
       {
         "d": "2026-10-14",
         "s": "accruing"
@@ -2513,14 +2545,14 @@
       {
         "d": "2026-12-12",
         "s": "in_range"
+      },
+      {
+        "d": "2026-12-13",
+        "s": "in_range"
       }
     ],
     "lltv-privilege": [
       {
-        "d": "2026-10-13",
-        "s": "parity"
-      },
-      {
         "d": "2026-10-14",
         "s": "parity"
       },
@@ -2759,14 +2791,14 @@
       {
         "d": "2026-12-12",
         "s": "negative"
+      },
+      {
+        "d": "2026-12-13",
+        "s": "parity"
       }
     ],
     "staking-flow": [
       {
-        "d": "2026-10-13",
-        "s": "accruing"
-      },
-      {
         "d": "2026-10-14",
         "s": "accruing"
       },
@@ -3004,15 +3036,15 @@
       },
       {
         "d": "2026-12-12",
+        "s": "falling"
+      },
+      {
+        "d": "2026-12-13",
         "s": "falling"
       }
     ],
     "stable-majority": [
       {
-        "d": "2026-10-13",
-        "s": "majority"
-      },
-      {
         "d": "2026-10-14",
         "s": "majority"
       },
@@ -3250,15 +3282,15 @@
       },
       {
         "d": "2026-12-12",
+        "s": "minority"
+      },
+      {
+        "d": "2026-12-13",
         "s": "minority"
       }
     ],
     "burn-line": [
       {
-        "d": "2026-10-13",
-        "s": "below"
-      },
-      {
         "d": "2026-10-14",
         "s": "below"
       },
@@ -3496,6 +3528,10 @@
       },
       {
         "d": "2026-12-12",
+        "s": "below"
+      },
+      {
+        "d": "2026-12-13",
         "s": "below"
       }
     ],
@@ -3623,6 +3659,10 @@
       {
         "d": "2026-12-12",
         "s": "flat"
+      },
+      {
+        "d": "2026-12-13",
+        "s": "flat"
       }
     ],
     "ethbtc-range": [
@@ -3749,6 +3789,10 @@
       {
         "d": "2026-12-12",
         "s": "in_range"
+      },
+      {
+        "d": "2026-12-13",
+        "s": "in_range"
       }
     ],
     "issuance-eip": [
@@ -3874,6 +3918,10 @@
       },
       {
         "d": "2026-12-12",
+        "s": "Draft"
+      },
+      {
+        "d": "2026-12-13",
         "s": "Draft"
       }
     ]
