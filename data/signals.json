@@ -1,6 +1,6 @@
 {
   "rulesVersion": "pathway-signals-v1",
-  "updatedAt": "2026-12-20T03:26:14.334Z",
+  "updatedAt": "2026-12-20T11:32:15.293Z",
   "push": {
     "channel": "ntfy",
     "connectedAt": "2026-11-13T01:09:31.487Z",
@@ -10,8 +10,8 @@
     "collateral-rank": {
       "state": "btc_leads",
       "since": "2026-10-06",
-      "value": 0.3989,
-      "valueAt": "2026-12-20T03:26:14.334Z",
+      "value": 0.3996,
+      "valueAt": "2026-12-20T11:32:15.293Z",
       "detail": {
         "line": 1
       },
@@ -21,8 +21,8 @@
     "collateral-share": {
       "state": "in_range",
       "since": "2026-11-11",
-      "value": 15.1,
-      "valueAt": "2026-12-20T03:26:14.334Z",
+      "value": 15.13,
+      "valueAt": "2026-12-20T11:32:15.293Z",
       "detail": {
         "center": 14.51,
         "scale": 1.1712539999999987,
@@ -38,7 +38,7 @@
       "state": "parity",
       "since": "2026-12-13",
       "value": 0.007,
-      "valueAt": "2026-12-20T03:26:14.334Z",
+      "valueAt": "2026-12-20T11:32:15.293Z",
       "detail": {
         "tolerance": 0.5
       },
@@ -48,10 +48,10 @@
     "staking-flow": {
       "state": "falling",
       "since": "2026-12-10",
-      "value": 36.185,
-      "valueAt": "2026-12-20T03:26:14.334Z",
+      "value": 36.182,
+      "valueAt": "2026-12-20T11:32:15.293Z",
       "detail": {
-        "change": -0.07699999999999818,
+        "change": -0.0799999999999983,
         "windowDays": 30,
         "reference": 36.262,
         "referenceDay": "2026-11-20"
@@ -63,7 +63,7 @@
       "state": "flat",
       "since": "2026-12-12",
       "value": 8074716,
-      "valueAt": "2026-12-20T03:26:14.334Z",
+      "valueAt": "2026-12-20T11:32:15.293Z",
       "detail": {
         "change": 0.022730423005112854,
         "windowDays": 30,
@@ -76,8 +76,8 @@
     "stable-majority": {
       "state": "majority",
       "since": "2026-12-16",
-      "value": 50.2,
-      "valueAt": "2026-12-20T03:26:14.334Z",
+      "value": 50.3,
+      "valueAt": "2026-12-20T11:32:15.293Z",
       "detail": {
         "line": 50
       },
@@ -87,8 +87,8 @@
     "burn-line": {
       "state": "below",
       "since": "2026-10-06",
-      "value": 6.505,
-      "valueAt": "2026-12-20T03:26:14.334Z",
+      "value": 6.498,
+      "valueAt": "2026-12-20T11:32:15.293Z",
       "detail": {
         "line": 10
       },
@@ -98,14 +98,14 @@
     "ethbtc-range": {
       "state": "in_range",
       "since": "2026-11-12",
-      "value": 0.03326,
-      "valueAt": "2026-12-20T03:26:14.334Z",
+      "value": 0.033334,
+      "valueAt": "2026-12-20T11:32:15.293Z",
       "detail": {
         "low": 0.025778,
         "high": 0.035151,
-        "positionPct": 79.8,
-        "daysSinceLow": 196.1,
-        "daysSinceHigh": 347.1
+        "positionPct": 80.6,
+        "daysSinceLow": 196.5,
+        "daysSinceHigh": 347.5
       },
       "dataOk": true,
       "pending": null
@@ -114,7 +114,7 @@
       "state": "Draft",
       "since": "2026-11-12",
       "value": "Draft",
-      "valueAt": "2026-12-20T03:26:14.334Z",
+      "valueAt": "2026-12-20T11:32:15.293Z",
       "detail": null,
       "dataOk": true,
       "pending": null
@@ -424,7 +424,7 @@
       },
       {
         "d": "2026-12-20",
-        "v": 0.3989
+        "v": 0.3996
       }
     ],
     "usdDebtEthSharePct": [
@@ -730,7 +730,7 @@
       },
       {
         "d": "2026-12-20",
-        "v": 15.1
+        "v": 15.13
       }
     ],
     "lltvGapPp": [
@@ -1342,7 +1342,7 @@
       },
       {
         "d": "2026-12-20",
-        "v": 36.185
+        "v": 36.182
       }
     ],
     "burnOffsetPct": [
@@ -1648,7 +1648,7 @@
       },
       {
         "d": "2026-12-20",
-        "v": 6.505
+        "v": 6.498
       }
     ],
     "stableStrictSharePct": [
@@ -1954,7 +1954,7 @@
       },
       {
         "d": "2026-12-20",
-        "v": 50.2
+        "v": 50.3
       }
     ],
     "treasuryCohortEth": [
@@ -2270,7 +2270,7 @@
       },
       {
         "d": "2026-12-20",
-        "v": 0.03326
+        "v": 0.033334
       }
     ]
   },
